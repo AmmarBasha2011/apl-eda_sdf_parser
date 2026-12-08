@@ -1,0 +1,20 @@
+{
+  "name": "eda_sdf_parser",
+  "package": "eda-sdf-parser",
+  "version": "1.0.0",
+  "title": "مكتبة eda_sdf_parser للغة APL",
+  "description": "مكتبة sdf_parser للغة APL. كلمات عربية للغة APL تلف حزمة sdf_parser.",
+  "entry": "eda_sdf_parser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eda-sdf-parser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eda_sdf_parser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eda_sdf_parser"
+}
